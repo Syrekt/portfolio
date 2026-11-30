@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Selim — Portfolio</title>
+  <meta name="description" content="Portfolio of Selim: projects, skills and contact information.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#top">Selim<span>.</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <button id="theme" aria-label="Toggle theme">◐</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Hi, I'm Selim</p>
+      <h1>I build things for the web.</h1>
+      <p class="lead">Developer focused on clean, fast and accessible software. Take a look at what I've been working on.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">View projects</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>I'm a developer who enjoys turning ideas into working products. I care about readable code, good design and continuous learning. Replace this paragraph with a few sentences about your background and what you're looking for.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Project One</h3>
+          <p>A short description of what this project does and the problem it solves.</p>
+          <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+          <a href="https://github.com/Syrekt" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p>A short description of what this project does and the problem it solves.</p>
+          <ul class="tags"><li>Node.js</li><li>API</li></ul>
+          <a href="https://github.com/Syrekt" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+        <article class="card">
+          <h3>Project Three</h3>
+          <p>A short description of what this project does and the problem it solves.</p>
+          <ul class="tags"><li>Python</li><li>CLI</li></ul>
+          <a href="https://github.com/Syrekt" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="tags big">
+        <li>JavaScript</li><li>TypeScript</li><li>HTML &amp; CSS</li><li>Node.js</li>
+        <li>Python</li><li>Git</li><li>SQL</li><li>Responsive design</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Want to work together or just say hello?</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:selassin@gmail.com">Email me</a>
+        <a class="btn" href="https://github.com/Syrekt" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Selim. Built with plain HTML, CSS and JS.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
