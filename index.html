@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Selim — Portfolio</title>
-  <meta name="description" content="Portfolio of Selim: projects, skills and contact information.">
+  <title>Selim Ağacan — Independent Game Developer</title>
+  <meta name="description" content="Selim Ağacan (PsychoSeel), independent game developer with 8+ years of experience. Godot, GameMaker, 2D gameplay and shaders.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -13,7 +13,7 @@
     <nav>
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
+      <a href="#jams">Jams</a>
       <a href="#contact">Contact</a>
       <button id="theme" aria-label="Toggle theme">◐</button>
     </nav>
@@ -21,63 +21,139 @@
 
   <main id="top">
     <section class="hero">
-      <p class="eyebrow">Hi, I'm Selim</p>
-      <h1>I build things for the web.</h1>
-      <p class="lead">Developer focused on clean, fast and accessible software. Take a look at what I've been working on.</p>
+      <p class="eyebrow">Ali Selim Ağacan · PsychoSeel</p>
+      <h1>Independent game developer.</h1>
+      <p class="lead">8+ years leading complex systems and design projects from concept to completion. I make stylized 2D games in Godot and GameMaker.</p>
       <div class="actions">
-        <a class="btn primary" href="#projects">View projects</a>
+        <a class="btn primary" href="#projects">View games</a>
         <a class="btn" href="#contact">Get in touch</a>
       </div>
     </section>
 
     <section id="about">
       <h2>About</h2>
-      <p>I'm a developer who enjoys turning ideas into working products. I care about readable code, good design and continuous learning. Replace this paragraph with a few sentences about your background and what you're looking for.</p>
+      <p>I'm an indie game developer focused on stylized 2D experiences with strong gameplay identity, atmospheric presentation and memorable worldbuilding. I've released multiple commercial and experimental games on Steam and itch.io under the name PsychoSeel.</p>
+      <p>My games often combine fast gameplay, dark fantasy or psychological themes, pixel art and experimental mechanics. I manage projects start to finish: prototyping, programming, visual direction, iteration, optimization, publishing and post-release support.</p>
+      <ul class="tags big">
+        <li>2D gameplay &amp; systems design</li>
+        <li>Pixel art &amp; retro visuals</li>
+        <li>Combat-focused action</li>
+        <li>Game feel &amp; pacing</li>
+        <li>Shaders &amp; 2D lighting</li>
+        <li>Rapid prototyping</li>
+        <li>Self-publishing</li>
+        <li>Godot</li>
+        <li>GameMaker</li>
+      </ul>
     </section>
 
     <section id="projects">
-      <h2>Projects</h2>
+      <h2>Games</h2>
+      <p class="muted">3 shipped on Steam, plus a growing list on itch.io.</p>
       <div class="grid">
         <article class="card">
-          <h3>Project One</h3>
-          <p>A short description of what this project does and the problem it solves.</p>
-          <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
-          <a href="https://github.com/Syrekt" target="_blank" rel="noopener">View on GitHub →</a>
+          <h3>Goblin Escape</h3>
+          <p>Playable on itch.io and available on Steam.</p>
+          <ul class="tags"><li>Godot</li><li>GDScript</li></ul>
+          <div class="links">
+            <a href="https://store.steampowered.com/app/3746640/Goblin_Escape/" target="_blank" rel="noopener">Steam →</a>
+            <a href="https://psychoseel.itch.io/goblin-escape/" target="_blank" rel="noopener">itch.io →</a>
+          </div>
         </article>
         <article class="card">
-          <h3>Project Two</h3>
-          <p>A short description of what this project does and the problem it solves.</p>
-          <ul class="tags"><li>Node.js</li><li>API</li></ul>
-          <a href="https://github.com/Syrekt" target="_blank" rel="noopener">View on GitHub →</a>
+          <h3>Dekamara</h3>
+          <p>Experimental, narrative-heavy game released on Steam.</p>
+          <ul class="tags"><li>Steam</li></ul>
+          <div class="links"><a href="https://store.steampowered.com/app/2471760/Dekamara/" target="_blank" rel="noopener">Steam →</a></div>
         </article>
         <article class="card">
-          <h3>Project Three</h3>
-          <p>A short description of what this project does and the problem it solves.</p>
-          <ul class="tags"><li>Python</li><li>CLI</li></ul>
-          <a href="https://github.com/Syrekt" target="_blank" rel="noopener">View on GitHub →</a>
+          <h3>Kalyzmyr</h3>
+          <p>Fast-paced hack-and-slash dungeon crawler with progression systems and defensive mechanics.</p>
+          <ul class="tags"><li>Action</li><li>Steam</li></ul>
+          <div class="links"><a href="https://store.steampowered.com/app/1826090/Kalyzmyr/" target="_blank" rel="noopener">Steam →</a></div>
+        </article>
+        <article class="card">
+          <h3>Oh Sheep!</h3>
+          <p>Arcade-style score attack game about survival and crowd management.</p>
+          <ul class="tags"><li>Arcade</li><li>Steam</li></ul>
+          <div class="links"><a href="https://store.steampowered.com/app/2062190/Oh_Sheep/" target="_blank" rel="noopener">Steam →</a></div>
+        </article>
+        <article class="card">
+          <h3>Kingdom Lost</h3>
+          <p>Narrative-driven project with psychological themes.</p>
+          <ul class="tags"><li>itch.io</li></ul>
+          <div class="links"><a href="https://psychoseel.itch.io/kingdom-lost/" target="_blank" rel="noopener">itch.io →</a></div>
         </article>
       </div>
     </section>
 
-    <section id="skills">
-      <h2>Skills</h2>
-      <ul class="tags big">
-        <li>JavaScript</li><li>TypeScript</li><li>HTML &amp; CSS</li><li>Node.js</li>
-        <li>Python</li><li>Git</li><li>SQL</li><li>Responsive design</li>
-      </ul>
+    <section id="jams">
+      <h2>Game jams</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Hero Shifter</h3>
+          <p class="meta">GGJ 2026 · Mask</p>
+          <p>Leave your isolated tribe, help villages along the way and gain new powers on your journey.</p>
+          <div class="links"><a href="https://psychoseel.itch.io/heroshifter/" target="_blank" rel="noopener">itch.io →</a></div>
+        </article>
+        <article class="card">
+          <h3>Secret Secretary</h3>
+          <p class="meta">GGJ 2024 · Make me laugh</p>
+          <p>A rival company's spy: make everyone laugh and drive office efficiency to zero.</p>
+          <div class="links"><a href="https://psychoseel.itch.io/secret-secretary/" target="_blank" rel="noopener">itch.io →</a></div>
+        </article>
+        <article class="card">
+          <h3>Gnomes vs Omnions</h3>
+          <p class="meta">GGJ 2023 · Roots</p>
+          <p>Defend a tree from gnomes by choosing how its roots grow underground.</p>
+          <div class="links"><a href="https://psychoseel.itch.io/gnomes-vs-omnions/" target="_blank" rel="noopener">itch.io →</a></div>
+        </article>
+        <article class="card">
+          <h3>Cottage Disaster</h3>
+          <p class="meta">CottageJam 2022</p>
+          <p>Tower defense where your plants shoot invading bugs, and you also sell them. Balance money against defense.</p>
+          <div class="links"><a href="https://psychoseel.itch.io/cottage-disaster/" target="_blank" rel="noopener">itch.io →</a></div>
+        </article>
+        <article class="card">
+          <h3>Neon Bishop</h3>
+          <p class="meta">GGJ 2022</p>
+          <p>Turn-based isometric pixel art strategy: defend objectives and position Aegis to block invaders.</p>
+          <div class="links"><a href="https://psychoseel.itch.io/neon-bishop/" target="_blank" rel="noopener">itch.io →</a></div>
+        </article>
+        <article class="card">
+          <h3>Voidbit</h3>
+          <p class="meta">Blossom Game Jam 2022</p>
+          <p>Journey through a corrupted forest and wipe out enemies with your void.</p>
+          <div class="links"><a href="https://psychoseel.itch.io/voidbit/" target="_blank" rel="noopener">itch.io →</a></div>
+        </article>
+        <article class="card">
+          <h3>Voice of Grimshear</h3>
+          <p class="meta">2021 · 4th place</p>
+          <p>Play an untalented but passionate bard who will do anything for fame, love and money.</p>
+          <div class="links"><a href="https://psychoseel.itch.io/voice-of-grimshear/" target="_blank" rel="noopener">itch.io →</a></div>
+        </article>
+        <article class="card">
+          <h3>Mending of Lucy's Heart</h3>
+          <p class="meta">GGJ 2020 · Repair</p>
+          <div class="links"><a href="https://psychoseel.itch.io/mending-of-lucys-heart/" target="_blank" rel="noopener">itch.io →</a></div>
+        </article>
+      </div>
     </section>
 
     <section id="contact">
       <h2>Contact</h2>
-      <p>Want to work together or just say hello?</p>
+      <p>Available for freelance work. Let's talk.</p>
       <div class="actions">
         <a class="btn primary" href="mailto:selassin@gmail.com">Email me</a>
+        <a class="btn" href="https://www.fiverr.com/psychomale" target="_blank" rel="noopener">Fiverr</a>
+        <a class="btn" href="https://discord.com/users/165069646750285825" target="_blank" rel="noopener">Discord</a>
+        <a class="btn" href="https://psychoseel.itch.io/" target="_blank" rel="noopener">itch.io</a>
         <a class="btn" href="https://github.com/Syrekt" target="_blank" rel="noopener">GitHub</a>
       </div>
     </section>
   </main>
 
-  <footer>© <span id="year"></span> Selim. Built with plain HTML, CSS and JS.</footer>
+  <footer>© <span id="year"></span> Selim Ağacan (PsychoSeel)</footer>
   <script src="script.js"></script>
 </body>
 </html>
